@@ -1,0 +1,7 @@
+id = "obsidian-theme"
+name = "Obsidian Theme"
+version = "0.1.0"
+schema_version = 1
+authors = ["Gabriel Andrade"]
+description = "A minimal dark theme inspired by Obsidian's aesthetic, featuring a clean and focused design with subtle contrasts."
+repository = "https://github.com/gabrielandrade/obsidian-theme.zed"
